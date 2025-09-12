@@ -32,3 +32,5 @@ Create a `.env` file in the backend folder with the following:
 MONGO_URI=your-mongodb-connection-string
 JWT_SECRET=your-secret-key
 PORT=4000
+<img width="1824" height="4152" alt="localhost_5173_ (4)" src="https://github.com/user-attachments/assets/58f8e105-8d4d-45f9-a875-c2b42e64e52e" />
+
